@@ -1,0 +1,21 @@
+{
+  "name": "deskflow",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "start": "npm run build && node --env-file-if-exists=.env server.js",
+    "test": "node --test",
+    "demo": "npm run build && node server.js --demo",
+    "test:api": "node workflow.test.js --live"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongodb": "^6.17.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "vite": "^7.1.0"
+  }
+}
