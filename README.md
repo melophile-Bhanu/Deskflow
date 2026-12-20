@@ -45,11 +45,36 @@ Run npm test for standalone validation checks. With the app running on port 3000
 
 This is a local single-workspace prototype. There are no accounts or permissions. Use fictional data and keep it on localhost. All tickets load together, history is embedded and refreshing is manual. Deletion is permanent.
 
-## AI development experience — complete before submission
+## AI-Assisted Development Experience
 
-ChatGPT helped generate the initial implementation, tests and setup guide. Code0 activities are still pending. Replace the prompts below with 3–5 actual activities. For each record the recommendation, what you accepted or rejected, the independent check you ran and the observed outcome.
+ChatGPT assisted with the initial application implementation,
+project structure, testing and debugging.
 
-- Ask Code0 to explain the stale update check in server.js. Open one ticket in two tabs, save in one and verify the second gets a conflict.
-- Ask for a test in workflow.test.js covering whitespace-only resolution notes. Review the assertion and run npm test.
-- Ask for a technician filter in main.jsx. Verify it works together with priority and search and can be cleared.
-- Ask for a review of the validation rules in tickets.js. Test the suggested edge cases through the API.
+The Code0 VS Code extension was configured and used during
+development for the following activities.
+
+### 1. Application Architecture Review
+Requested analysis of the Express APIs, MongoDB integration
+and application architecture. Repository indexing limitations
+prevented completion of the analysis.
+
+### 2. Backend Code Review
+Provided server.js directly to Code0 for reviewing CRUD
+operations and error handling. A Windows sandbox compatibility
+issue interrupted the review.
+
+### 3. Development Environment Troubleshooting
+Configured OpenRouter and subsequently Codex CLI as alternative
+AI providers. Investigated API rate limits, workspace access
+and sandbox compatibility issues.
+
+### Independent Verification
+- Created and retrieved seven sample support tickets.
+- Verified ticket status updates and dashboard counts.
+- Confirmed ticket retrieval after browser refresh.
+
+### Known Limitations
+- Code0-assisted reviews could not be fully completed due to
+  provider rate limits and Windows sandbox compatibility issues.
+- Role-based authentication is not implemented.
+- The application is designed for local execution.
